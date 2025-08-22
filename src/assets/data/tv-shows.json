@@ -1,0 +1,459 @@
+{
+  "categories": [
+    {
+      "name": "Action",
+      "shows": [
+        {
+          "id": 1,
+          "title": "The Boys",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A group of vigilantes set out to take down corrupt superheroes who abuse their superpowers.",
+          "episodes": 24,
+          "seasons": 3,
+          "rating": 8.7,
+          "link": "https://www.primevideo.com/detail/The-Boys/0KRGHGZZQNL4JQZemGfXGfZFD4",
+          "playlist": "https://www.primevideo.com/detail/The-Boys/0KRGHGZZQNL4JQZemGfXGfZFD4"
+        },
+        {
+          "id": 2,
+          "title": "Sacred Games",
+          "country": "Indian",
+          "image": "https://images.unsplash.com/photo-1598890777032-9c159cb5c4d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A police officer receives a phone call from a gangster who tells him to save the city within 25 days.",
+          "episodes": 16,
+          "seasons": 2,
+          "rating": 8.6,
+          "link": "https://www.netflix.com/title/80115328",
+          "playlist": "https://www.netflix.com/title/80115328"
+        },
+        {
+          "id": 3,
+          "title": "Vagabond",
+          "country": "Korean",
+          "image": "https://images.unsplash.com/photo-1619994948937-ef1e758d46ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A stuntman involved in a tragic plane crash discovers a national corruption scandal in the process.",
+          "episodes": 16,
+          "seasons": 1,
+          "rating": 8.2,
+          "link": "https://www.netflix.com/title/81095101",
+          "playlist": "https://www.netflix.com/title/81095101"
+        },
+        {
+          "id": 4,
+          "title": "Alice in Borderland",
+          "country": "Japanese",
+          "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "An obsessed gamer and his friends find themselves in a parallel Tokyo where they must compete in dangerous games.",
+          "episodes": 8,
+          "seasons": 2,
+          "rating": 7.7,
+          "link": "https://www.netflix.com/title/80200575",
+          "playlist": "https://www.netflix.com/title/80200575"
+        },
+        {
+          "id": 5,
+          "title": "Jack Ryan",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1542204165-65bf26472b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "Up-and-coming CIA analyst Jack Ryan uncovers a pattern in terrorist communication that launches him into the center of a dangerous gambit.",
+          "episodes": 30,
+          "seasons": 4,
+          "rating": 8.1,
+          "link": "https://www.primevideo.com/detail/Jack-Ryan/0G2QUP5VJUWJ8NQO7S3D6ZJQ4M",
+          "playlist": "https://www.primevideo.com/detail/Jack-Ryan/0G2QUP5VJUWJ8NQO7S3D6ZJQ4M"
+        }
+      ]
+    },
+    {
+      "name": "Comedy",
+      "shows": [
+        {
+          "id": 6,
+          "title": "The Office",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, and tedium.",
+          "episodes": 188,
+          "seasons": 9,
+          "rating": 8.9,
+          "link": "https://www.peacocktv.com/stream-tv/the-office",
+          "playlist": "https://www.peacocktv.com/stream-tv/the-office"
+        },
+        {
+          "id": 7,
+          "title": "Mirzapur",
+          "country": "Indian",
+          "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A shocking incident at a wedding procession ignites a series of events entangling the lives of two families in the lawless city of Mirzapur.",
+          "episodes": 19,
+          "seasons": 2,
+          "rating": 8.4,
+          "link": "https://www.primevideo.com/detail/Mirzapur/0G9GQ5ZQZQZQZQZQZQZQZQZQZQ",
+          "playlist": "https://www.primevideo.com/detail/Mirzapur/0G9GQ5ZQZQZQZQZQZQZQZQZQZQ"
+        },
+        {
+          "id": 8,
+          "title": "Welcome to Waikiki",
+          "country": "Korean",
+          "image": "https://images.unsplash.com/photo-1619994948937-ef1e758d46ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A hilarious sitcom about three young men running a guesthouse while pursuing their dreams in the entertainment industry.",
+          "episodes": 40,
+          "seasons": 2,
+          "rating": 8.2,
+          "link": "https://www.netflix.com/title/81026701",
+          "playlist": "https://www.netflix.com/title/81026701"
+        },
+        {
+          "id": 9,
+          "title": "Midnight Diner",
+          "country": "Japanese",
+          "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "At a small diner in Tokyo, the master chef whips up delicious meals for his customers, each with their own unique stories.",
+          "episodes": 50,
+          "seasons": 5,
+          "rating": 8.6,
+          "link": "https://www.netflix.com/title/80112115",
+          "playlist": "https://www.netflix.com/title/80112115"
+        },
+        {
+          "id": 10,
+          "title": "Brooklyn Nine-Nine",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "Comedy series following the exploits of Det. Jake Peralta and his diverse, lovable colleagues as they police the NYPD's 99th Precinct.",
+          "episodes": 153,
+          "seasons": 8,
+          "rating": 8.4,
+          "link": "https://www.peacocktv.com/stream-tv/brooklyn-nine-nine",
+          "playlist": "https://www.peacocktv.com/stream-tv/brooklyn-nine-nine"
+        }
+      ]
+    },
+    {
+      "name": "Drama",
+      "shows": [
+        {
+          "id": 11,
+          "title": "Breaking Bad",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A high school chemistry teacher diagnosed with cancer turns to a life of crime to secure his family's future.",
+          "episodes": 62,
+          "seasons": 5,
+          "rating": 9.5,
+          "link": "https://www.netflix.com/title/70143836",
+          "playlist": "https://www.netflix.com/title/70143836"
+        },
+        {
+          "id": 12,
+          "title": "Scam 1992",
+          "country": "Indian",
+          "image": "https://images.unsplash.com/photo-1598890777032-9c159cb5c4d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "The true story of Harshad Mehta, a stockbroker who took the stock market to dizzying heights and his catastrophic downfall.",
+          "episodes": 10,
+          "seasons": 1,
+          "rating": 9.5,
+          "link": "https://www.sonyliv.com/shows/scam-1992-the-harshad-mehta-story-1700000099",
+          "playlist": "https://www.sonyliv.com/shows/scam-1992-the-harshad-mehta-story-1700000099"
+        },
+        {
+          "id": 13,
+          "title": "Crash Landing on You",
+          "country": "Korean",
+          "image": "https://images.unsplash.com/photo-1619994948937-ef1e758d46ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A South Korean heiress accidentally paraglides into North Korea and meets an army officer who decides to help her hide.",
+          "episodes": 16,
+          "seasons": 1,
+          "rating": 8.7,
+          "link": "https://www.netflix.com/title/81159258",
+          "playlist": "https://www.netflix.com/title/81159258"
+        },
+        {
+          "id": 14,
+          "title": "The Naked Director",
+          "country": "Japanese",
+          "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "The story of Toru Muranishi, a man who revolutionized the porn industry in 1980s Japan.",
+          "episodes": 16,
+          "seasons": 2,
+          "rating": 7.8,
+          "link": "https://www.netflix.com/title/80221522",
+          "playlist": "https://www.netflix.com/title/80221522"
+        },
+        {
+          "id": 15,
+          "title": "The Crown",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "Follows the political rivalries and romance of Queen Elizabeth II's reign and the events that shaped the second half of the 20th century.",
+          "episodes": 40,
+          "seasons": 4,
+          "rating": 8.7,
+          "link": "https://www.netflix.com/title/80025678",
+          "playlist": "https://www.netflix.com/title/80025678"
+        }
+      ]
+    },
+    {
+      "name": "Thriller",
+      "shows": [
+        {
+          "id": 16,
+          "title": "Money Heist",
+          "country": "Spanish",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "Eight thieves take hostages and lock themselves in the Royal Mint of Spain as a criminal mastermind manipulates the police.",
+          "episodes": 41,
+          "seasons": 5,
+          "rating": 8.3,
+          "link": "https://www.netflix.com/title/80192098",
+          "playlist": "https://www.netflix.com/title/80192098"
+        },
+        {
+          "id": 17,
+          "title": "Asur",
+          "country": "Indian",
+          "image": "https://images.unsplash.com/photo-1598890777032-9c159cb5c4d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A forensic expert and a cop join forces to track down a serial killer who believes he is the embodiment of the ancient demon Asur.",
+          "episodes": 16,
+          "seasons": 2,
+          "rating": 8.5,
+          "link": "https://www.voot.com/shows/asur/103485",
+          "playlist": "https://www.voot.com/shows/asur/103485"
+        },
+        {
+          "id": 18,
+          "title": "Stranger",
+          "country": "Korean",
+          "image": "https://images.unsplash.com/photo-1619994948937-ef1e758d46ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A prosecutor with no emotions and a passionate policewoman work together to solve a mysterious murder case.",
+          "episodes": 32,
+          "seasons": 2,
+          "rating": 8.6,
+          "link": "https://www.netflix.com/title/80193558",
+          "playlist": "https://www.netflix.com/title/80193558"
+        },
+        {
+          "id": 19,
+          "title": "Erased",
+          "country": "Japanese",
+          "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "After finding his mother killed, Satoru's time-traveling ability takes him back 18 years to prevent the incident.",
+          "episodes": 12,
+          "seasons": 1,
+          "rating": 8.5,
+          "link": "https://www.netflix.com/title/80117082",
+          "playlist": "https://www.netflix.com/title/80117082"
+        },
+        {
+          "id": 20,
+          "title": "Mindhunter",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "In the late 1970s, two FBI agents expand criminal science by delving into the psychology of murder.",
+          "episodes": 19,
+          "seasons": 2,
+          "rating": 8.6,
+          "link": "https://www.netflix.com/title/80114855",
+          "playlist": "https://www.netflix.com/title/80114855"
+        }
+      ]
+    },
+    {
+      "name": "Horror",
+      "shows": [
+        {
+          "id": 21,
+          "title": "The Haunting of Hill House",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "Flashing between past and present, a fractured family confronts haunting memories of their old home.",
+          "episodes": 10,
+          "seasons": 1,
+          "rating": 8.6,
+          "link": "https://www.netflix.com/title/80189221",
+          "playlist": "https://www.netflix.com/title/80189221"
+        },
+        {
+          "id": 22,
+          "title": "Betaal",
+          "country": "Indian",
+          "image": "https://images.unsplash.com/photo-1598890777032-9c159cb5c4d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A remote village becomes the arena of a breathless battle when a two-century-old East India Company Colonel and his battalion of zombie redcoats are unleashed.",
+          "episodes": 4,
+          "seasons": 1,
+          "rating": 5.5,
+          "link": "https://www.netflix.com/title/81160690",
+          "playlist": "https://www.netflix.com/title/81160690"
+        },
+        {
+          "id": 23,
+          "title": "Sweet Home",
+          "country": "Korean",
+          "image": "https://images.unsplash.com/photo-1619994948937-ef1e758d46ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "As humans turn into savage monsters, one troubled teenager and his apartment neighbors fight to survive.",
+          "episodes": 10,
+          "seasons": 1,
+          "rating": 7.3,
+          "link": "https://www.netflix.com/title/81061734",
+          "playlist": "https://www.netflix.com/title/81061734"
+        },
+        {
+          "id": 24,
+          "title": "Ju-On: Origins",
+          "country": "Japanese",
+          "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A researcher looking into the infamous Ju-on curse discovers that a house has been the site of ongoing horrors for decades.",
+          "episodes": 6,
+          "seasons": 1,
+          "rating": 6.2,
+          "link": "https://www.netflix.com/title/81054863",
+          "playlist": "https://www.netflix.com/title/81054863"
+        },
+        {
+          "id": 25,
+          "title": "American Horror Story",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "An anthology series centering on different characters and locations, including a house with a murderous past and an insane asylum.",
+          "episodes": 112,
+          "seasons": 10,
+          "rating": 8.0,
+          "link": "https://www.hulu.com/series/american-horror-story",
+          "playlist": "https://www.hulu.com/series/american-horror-story"
+        }
+      ]
+    },
+    {
+      "name": "Romance",
+      "shows": [
+        {
+          "id": 26,
+          "title": "Bridgerton",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "The eight close-knit siblings of the Bridgerton family look for love and happiness in London high society.",
+          "episodes": 16,
+          "seasons": 2,
+          "rating": 7.3,
+          "link": "https://www.netflix.com/title/80232398",
+          "playlist": "https://www.netflix.com/title/80232398"
+        },
+        {
+          "id": 27,
+          "title": "Little Things",
+          "country": "Indian",
+          "image": "https://images.unsplash.com/photo-1598890777032-9c159cb5c4d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A live-in couple in their 20s navigates the ups and downs of work, personal ambitions and emotions in Mumbai.",
+          "episodes": 28,
+          "seasons": 4,
+          "rating": 8.3,
+          "link": "https://www.netflix.com/title/80993171",
+          "playlist": "https://www.netflix.com/title/80993171"
+        },
+        {
+          "id": 28,
+          "title": "What's Wrong with Secretary Kim",
+          "country": "Korean",
+          "image": "https://images.unsplash.com/photo-1619994948937-ef1e758d46ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A narcissistic executive faces a crisis when his perfect secretary announces she's quitting after nine years.",
+          "episodes": 16,
+          "seasons": 1,
+          "rating": 8.2,
+          "link": "https://www.netflix.com/title/80906955",
+          "playlist": "https://www.netflix.com/title/80906955"
+        },
+        {
+          "id": 29,
+          "title": "Good Morning Call",
+          "country": "Japanese",
+          "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "After being scammed into renting an apartment, a high school girl ends up living with the most popular boy in school.",
+          "episodes": 23,
+          "seasons": 2,
+          "rating": 7.6,
+          "link": "https://www.netflix.com/title/80156102",
+          "playlist": "https://www.netflix.com/title/80156102"
+        },
+        {
+          "id": 30,
+          "title": "Outlander",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A married combat nurse from 1945 is mysteriously swept back in time to 1743 where she meets a young Scottish warrior.",
+          "episodes": 75,
+          "seasons": 6,
+          "rating": 8.4,
+          "link": "https://www.starz.com/us/en/series/outlander-39712",
+          "playlist": "https://www.starz.com/us/en/series/outlander-39712"
+        }
+      ]
+    },
+    {
+      "name": "Crime",
+      "shows": [
+        {
+          "id": 31,
+          "title": "Narcos",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "The story of the rise and fall of Pablo Escobar and the Medellin cartel, and the efforts of the DEA to bring him down.",
+          "episodes": 30,
+          "seasons": 3,
+          "rating": 8.8,
+          "link": "https://www.netflix.com/title/80025172",
+          "playlist": "https://www.netflix.com/title/80025172"
+        },
+        {
+          "id": 32,
+          "title": "Sacred Games",
+          "country": "Indian",
+          "image": "https://images.unsplash.com/photo-1598890777032-9c159cb5c4d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A link in their pasts leads an honest cop to a fugitive gang boss, whose cryptic warning spurs the officer on a quest to save Mumbai from cataclysm.",
+          "episodes": 16,
+          "seasons": 2,
+          "rating": 8.8,
+          "link": "https://www.netflix.com/title/80115328",
+          "playlist": "https://www.netflix.com/title/80115328"
+        },
+        {
+          "id": 33,
+          "title": "Signal",
+          "country": "Korean",
+          "image": "https://images.unsplash.com/photo-1619994948937-ef1e758d46ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "A walkie-talkie allows a detective in the present to communicate with a detective in the past to solve cold cases.",
+          "episodes": 16,
+          "seasons": 1,
+          "rating": 8.7,
+          "link": "https://www.netflix.com/title/80991123",
+          "playlist": "https://www.netflix.com/title/80991123"
+        },
+        {
+          "id": 34,
+          "title": "Erased",
+          "country": "Japanese",
+          "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "After finding his mother killed, Satoru's time-traveling ability takes him back 18 years to prevent the incident.",
+          "episodes": 12,
+          "seasons": 1,
+          "rating": 8.5,
+          "link": "https://www.netflix.com/title/80117082",
+          "playlist": "https://www.netflix.com/title/80117082"
+        },
+        {
+          "id": 35,
+          "title": "True Detective",
+          "country": "American",
+          "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "description": "Seasonal anthology series in which police investigations unearth the personal and professional secrets of those involved.",
+          "episodes": 24,
+          "seasons": 3,
+          "rating": 8.9,
+          "link": "https://www.hbo.com/true-detective",
+          "playlist": "https://www.hbo.com/true-detective"
+        }
+      ]
+    }
+  ]
+}

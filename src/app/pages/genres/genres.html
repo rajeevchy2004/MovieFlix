@@ -1,0 +1,15 @@
+<div class="genres-page">
+  <h2>{{ genre }} - Top Movies & Web Series</h2>
+
+  <div class="shows-container">
+    <div *ngFor="let show of shows" class="show-card">
+      <a [routerLink]="show.url">
+        <img [src]="show.image" [alt]="show.title" />
+        <div class="show-info">
+          <h3>{{ show.title }}</h3>
+          <p>{{ show.type }}</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>

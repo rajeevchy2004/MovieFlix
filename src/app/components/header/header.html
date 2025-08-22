@@ -1,0 +1,67 @@
+<header class="header">
+  <div class="header-container">
+    <!-- Left side - Logo -->
+    <div class="logo">
+      <a routerLink="/" class="logo-link">
+        <span class="logo-icon">🎬</span>
+        <span class="app-name">MovieFlix</span>
+      </a>
+    </div>
+
+    <!-- Middle - Navigation -->
+    <nav class="nav">
+      <ul class="nav-list">
+        <li class="nav-item">
+          <a routerLink="/" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/movies" class="nav-link">Movies</a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/tv-shows" class="nav-link">TV Shows</a>
+        </li>
+
+        <!-- Genres Dropdown -->
+        <li class="nav-item dropdown" (mouseenter)="isGenresOpen = true" (mouseleave)="closeGenres()">
+          <a href="#" class="nav-link" (click)="toggleGenres(); $event.preventDefault()">Genres ▾</a>
+          <div class="dropdown-menu genres-container" [class.active]="isGenresOpen">
+            <div class="genres-header">
+              <h3>Browse by Genre</h3>
+              <p>Discover movies by your favorite genres</p>
+            </div>
+
+            <!-- Genres Grid with Router Links -->
+            <div class="genres-grid">
+              <a *ngFor="let genre of genres"
+                 [routerLink]="'/genres'"
+                 [queryParams]="{ genre: genre }"
+                 class="genre-item">
+                <span class="genre-icon">{{ getGenreIcon(genre) }}</span>
+                <span class="genre-name">{{ genre }}</span>
+              </a>
+            </div>
+
+            <div class="genres-footer">
+              <a [routerLink]="'/genres'" class="view-all">View All Genres →</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-item">
+          <a routerLink="/trending" class="nav-link">Trending</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Right side - Theme toggle and Auth -->
+    <div class="header-actions">
+      <button class="theme-toggle" (click)="toggleTheme()">
+        {{ isDarkMode ? '☀️' : '🌙' }}
+      </button>
+      <div class="auth-buttons">
+        <a routerLink="/login" class="btn btn-outline">Login</a>
+        <a routerLink="/signup" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</header>

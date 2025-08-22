@@ -1,0 +1,91 @@
+<app-header></app-header>
+
+<main class="tv-shows-page">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>TV Shows & Web Series</h1>
+      <p>Discover the best shows from around the world across all genres</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">{{ getTotalShows() }}+</span>
+          <span class="stat-label">Shows</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">{{ getTotalCategories() }}+</span>
+          <span class="stat-label">Genres</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Countries</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-background"></div>
+  </section>
+
+  <!-- Error Message -->
+  <div *ngIf="errorMessage" class="error-container">
+    <div class="error-icon">⚠️</div>
+    <h3>Error Loading TV Shows</h3>
+    <p>{{ errorMessage }}</p>
+  </div>
+
+  <!-- Loading State -->
+  <div *ngIf="isLoading && !errorMessage" class="loading-container">
+    <div class="spinner"></div>
+    <p>Loading amazing shows...</p>
+  </div>
+
+  <!-- TV Shows by Category -->
+  <div *ngIf="!isLoading && !errorMessage" class="categories-container">
+    <section *ngFor="let category of categories" class="category-section">
+      <div class="category-header">
+        <h2 class="category-title">{{ category.name }}</h2>
+        <div class="category-indicator"></div>
+      </div>
+      
+      <div class="shows-grid">
+        <div *ngFor="let show of category.shows" class="show-card" (click)="openShowLink(show.link)">
+          <div class="show-image">
+            <!-- ✅ YAHAN ERROR HANDLER ADD KIA HAI ✅ -->
+            <img [src]="show.image" [alt]="show.title" (error)="handleImageError($event, show)">
+            <div class="show-overlay">
+              <button class="play-button">▶</button>
+            </div>
+            <div class="show-rating">
+              ⭐ {{ show.rating }}
+            </div>
+            <div class="show-badge">
+              {{ show.seasons }} Season{{ show.seasons > 1 ? 's' : '' }}
+            </div>
+          </div>
+          
+          <div class="show-content">
+            <h3 class="show-title">{{ show.title }}</h3>
+            <div class="show-meta">
+              <span class="show-country">
+                {{ getCountryFlag(show.country) }} {{ show.country }}
+              </span>
+              <span class="show-episodes">
+                {{ show.episodes }} Episodes
+              </span>
+            </div>
+            <p class="show-description">{{ show.description }}</p>
+            
+            <div class="show-actions">
+              <a [href]="show.link" target="_blank" class="btn-watch" (click)="$event.stopPropagation()">
+                Watch Now
+              </a>
+              <a [href]="show.playlist" target="_blank" class="btn-playlist" (click)="$event.stopPropagation()">
+                Playlist
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<app-footer></app-footer>

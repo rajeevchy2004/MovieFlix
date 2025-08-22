@@ -1,0 +1,88 @@
+<app-header></app-header>
+
+<div class="auth-container">
+  <div class="auth-background">
+    <div class="auth-background-overlay"></div>
+    <div class="auth-background-content">
+      <h2>Join MovieFlix Today</h2>
+      <p>Access thousands of movies and TV shows</p>
+    </div>
+  </div>
+
+  <div class="auth-form-container">
+    <div class="auth-form-wrapper">
+      <h2>Create Account</h2>
+      <p class="auth-subtitle">Sign up to start your movie journey</p>
+
+      <form class="auth-form" (ngSubmit)="onSubmit()">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            placeholder="Enter your full name" 
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="Enter your email" 
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input 
+            type="tel" 
+            id="phone" 
+            name="phone" 
+            placeholder="Enter your phone number" 
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input 
+            type="password" 
+            id="password" 
+            name="password" 
+            placeholder="Create a password" 
+            required
+          >
+          <p class="password-hint">Must be at least 8 characters</p>
+        </div>
+
+        <button type="submit" class="btn-auth btn-primary">Sign Up</button>
+      </form>
+
+      <div class="auth-divider">
+        <span>Or</span>
+      </div>
+
+      <div class="social-auth">
+        <button class="btn-social btn-google">
+          <span class="social-icon">🔍</span>
+          Sign up with Google
+        </button>
+        <button class="btn-social btn-facebook">
+          <span class="social-icon">ƒ</span>
+          Sign up with Facebook
+        </button>
+      </div>
+
+      <p class="auth-redirect">
+        Already have an account? <a routerLink="/login" class="auth-link">Log In</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<app-footer></app-footer>

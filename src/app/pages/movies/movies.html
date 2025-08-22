@@ -1,0 +1,51 @@
+<app-header></app-header>
+
+<main class="movies-page">
+  <div class="container">
+    <div class="page-header">
+      <h1 class="page-title">All Movies</h1>
+      <p class="page-description">Browse our extensive collection of movies from various genres and countries</p>
+    </div>
+
+    <!-- Categories Filter -->
+    <div class="categories-filter" *ngIf="categories.length > 0">
+      <div class="filter-title">Filter by Category:</div>
+      <div class="category-buttons">
+        <button 
+          *ngFor="let category of categories" 
+          class="category-btn" 
+          [class.active]="selectedCategory === category"
+          (click)="filterByCategory(category)">
+          {{ category }}
+        </button>
+      </div>
+    </div>
+
+    <!-- Movies Grid -->
+    <div class="movies-grid">
+      <div class="movie-card" *ngFor="let movie of allMovies">
+        <div class="movie-poster">
+          <img [src]="movie.poster" [alt]="movie.title" (error)="handleImageError($event, movie)">
+          <div class="movie-rating">{{ movie.rating }}</div>
+          <div class="movie-country">{{ movie.country }}</div>
+        </div>
+        <div class="movie-info">
+          <h3 class="movie-title">{{ movie.title }}</h3>
+          <div class="movie-details">
+            <span class="movie-year">{{ movie.year }}</span>
+            <span class="movie-genres">{{ movie.genre.join(', ') }}</span>
+          </div>
+          <button class="btn-watch" (click)="watchMovie(movie)">Watch Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- No Results Message -->
+    <div *ngIf="allMovies.length === 0" class="no-results">
+      <h3>No movies found</h3>
+      <p>Check back later for new additions.</p>
+    </div>
+  </div>
+</main>
+
+<app-footer></app-footer>
